@@ -1,0 +1,15 @@
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Configuration/FeverAPIConfiguration.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/DTO/ActivityDTO.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/DTO/ProfileDTO.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Protocols/RepositoryProtocols.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/ActivitiesResponseDTO.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/AuthResponseDTO.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/CheckoutResponseDTO.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/CitiesResponseDTO.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverActivitiesRepository.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverAuthRepository.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverCityRepository.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverOrderRepository.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverProfileRepository.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/MockDataProvider.swift
+/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/MockNetworkLayer.swift

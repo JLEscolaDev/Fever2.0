@@ -1,0 +1,65 @@
+{
+  "": {
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/master.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ActivityCardView.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ActivityCardView.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ActivityCardView.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ActivityCardView~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ActivityCardView.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/BadgeView.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/BadgeView.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/BadgeView.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/BadgeView~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/BadgeView.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/DesignButton.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignButton.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignButton.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignButton~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignButton.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ErrorView.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ErrorView.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ErrorView.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ErrorView~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ErrorView.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/LoaderView.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/LoaderView.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/LoaderView.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/LoaderView~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/LoaderView.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/MaintenanceView.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/MaintenanceView.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/MaintenanceView.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/MaintenanceView~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/MaintenanceView.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/CornerRadius.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/CornerRadius.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/CornerRadius.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/CornerRadius~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/CornerRadius.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignColor.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignColor.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignColor.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignColor~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignColor.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignFont.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignFont.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignFont.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignFont~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignFont.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/Spacing.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/Spacing.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/Spacing.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/Spacing~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/Spacing.swiftdeps"
+  }
+}

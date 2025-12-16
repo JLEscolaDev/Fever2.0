@@ -1,0 +1,95 @@
+{
+  "": {
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/master.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Configuration/FeverAPIConfiguration.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAPIConfiguration.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAPIConfiguration.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAPIConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAPIConfiguration.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/DTO/ActivityDTO.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivityDTO.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivityDTO.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivityDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivityDTO.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/DTO/ProfileDTO.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ProfileDTO.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ProfileDTO.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ProfileDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ProfileDTO.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Protocols/RepositoryProtocols.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/RepositoryProtocols.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/RepositoryProtocols.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/RepositoryProtocols~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/RepositoryProtocols.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/ActivitiesResponseDTO.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivitiesResponseDTO.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivitiesResponseDTO.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivitiesResponseDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/ActivitiesResponseDTO.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/AuthResponseDTO.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/AuthResponseDTO.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/AuthResponseDTO.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/AuthResponseDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/AuthResponseDTO.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/CheckoutResponseDTO.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CheckoutResponseDTO.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CheckoutResponseDTO.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CheckoutResponseDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CheckoutResponseDTO.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Responses/CitiesResponseDTO.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CitiesResponseDTO.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CitiesResponseDTO.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CitiesResponseDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/CitiesResponseDTO.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverActivitiesRepository.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverActivitiesRepository.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverActivitiesRepository.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverActivitiesRepository~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverActivitiesRepository.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverAuthRepository.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAuthRepository.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAuthRepository.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAuthRepository~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAuthRepository.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverCityRepository.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverCityRepository.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverCityRepository.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverCityRepository~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverCityRepository.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverOrderRepository.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverOrderRepository.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverOrderRepository.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverOrderRepository~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverOrderRepository.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/FeverProfileRepository.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverProfileRepository.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverProfileRepository.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverProfileRepository~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverProfileRepository.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/MockDataProvider.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockDataProvider.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockDataProvider.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockDataProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockDataProvider.swiftdeps"
+  },
+  "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/Sources/FeverAPI/Services/MockNetworkLayer.swift": {
+    "dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockNetworkLayer.d",
+    "object": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockNetworkLayer.swift.o",
+    "swiftmodule": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockNetworkLayer~partial.swiftmodule",
+    "swift-dependencies": "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/MockNetworkLayer.swiftdeps"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.DesignSystem-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/sources",
+      "importPath" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ActivityCardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/BadgeView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/DesignButton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ErrorView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/LoaderView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/MaintenanceView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/CornerRadius.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignColor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignFont.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/Spacing.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "DesignSystem",
+      "moduleOutputPath" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/Modules/DesignSystem.swiftmodule",
+      "objects" : [
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ActivityCardView.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/BadgeView.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignButton.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ErrorView.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/LoaderView.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/MaintenanceView.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/CornerRadius.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignColor.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignFont.swift.o",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/Spacing.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignSystem-Swift.h",
+        "-swift-version",
+        "6",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "designsystem"
+      ],
+      "outputFileMapPath" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ActivityCardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/BadgeView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignButton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/ErrorView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/LoaderView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/MaintenanceView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/CornerRadius.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignColor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignFont.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/Spacing.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/Modules/DesignSystem.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ActivityCardView.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/BadgeView.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/DesignButton.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ErrorView.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/LoaderView.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/MaintenanceView.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/CornerRadius.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignColor.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignFont.swift",
+        "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/Spacing.swift"
+      ],
+      "tempsPath" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "DesignSystem" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "DesignSystem",
+      "-package-name",
+      "designsystem",
+      "-incremental",
+      "-c",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ActivityCardView.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/BadgeView.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/DesignButton.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ErrorView.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/LoaderView.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/MaintenanceView.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/CornerRadius.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignColor.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignFont.swift",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/Spacing.swift",
+      "-I",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignSystem-Swift.h",
+      "-swift-version",
+      "6",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "designsystem",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "DesignSystem" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ActivityCardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/BadgeView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/DesignButton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/ErrorView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/LoaderView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Components/MaintenanceView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/CornerRadius.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignColor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/DesignFont.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/Sources/DesignSystem/Tokens/Spacing.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/sources"
+    },
+    "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

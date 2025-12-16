@@ -1,0 +1,4 @@
+module DesignSystem {
+    header "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/DesignSystem/.build/arm64-apple-macosx/debug/DesignSystem.build/DesignSystem-Swift.h"
+    requires objc
+}

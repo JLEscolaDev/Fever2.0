@@ -1,0 +1,4 @@
+module FeverAPI {
+    header "/Users/jle/projects/Projects/FeverDemo/Fever2.0/Packages/FeverAPI/.build/arm64-apple-macosx/debug/FeverAPI.build/FeverAPI-Swift.h"
+    requires objc
+}

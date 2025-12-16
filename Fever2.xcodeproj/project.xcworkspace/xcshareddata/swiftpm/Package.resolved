@@ -1,0 +1,15 @@
+{
+  "originHash" : "acbc0a02a6e26da1250deb6a99fa5d6d73062907510b2adbdd3327c671d8bedc",
+  "pins" : [
+    {
+      "identity" : "design",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/JLEscolaDev/Design",
+      "state" : {
+        "branch" : "main",
+        "revision" : "302e9a7dade101d0dd32b78d7d6195f6bdcdcd1c"
+      }
+    }
+  ],
+  "version" : 3
+}
